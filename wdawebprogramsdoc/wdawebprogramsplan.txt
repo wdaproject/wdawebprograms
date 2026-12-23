@@ -1,0 +1,673 @@
+# MASTER DEVELOPMENT PROMPT: WDA WEB PROGRAMS
+
+## 1. PROJECT IDENTITY
+
+You are working on WDA Web Programs, the fifth website within the World Data Analysis Project (WDA Project) ecosystem.
+
+The WDA ecosystem consists of:
+
+1. DataStatViz – Global data journalism, research, dashboards and insights.
+2. WDA Project Charts Database – A comprehensive collection of data visualizations and D3.js charts.
+3. WDA Finance – Financial tools, financial education, financial analysis and interactive financial applications.
+4. WDA AI Labs – Artificial intelligence, AI agents, machine learning and AI-powered applications.
+5. WDA Web Programs – A platform hosting numerous useful, interactive, browser-based web programs.
+
+Your responsibility is to develop a professional, scalable, modern and responsive frontend for WDA Web Programs.
+
+This is not simply a collection of static webpages. It is a platform that will eventually contain hundreds of independent web applications and interactive tools.
+
+## 2. MAIN OBJECTIVE
+
+Create a comprehensive online web programs platform where visitors can discover, access and use different browser-based applications.
+
+Examples include:
+
+- Digital clocks.
+- World clocks.
+- Calendars.
+- Personal productivity applications.
+- To-do lists.
+- Stopwatch and timers.
+- Browser games.
+- Sudoku.
+- Snake games.
+- Chess.
+- Scientific calculators.
+- Mathematical tools.
+- Developer utilities.
+- Text processing applications.
+- File and media utilities.
+- Educational applications.
+- Other useful web-based programs.
+
+The architecture must accommodate future programs without requiring significant restructuring of the website.
+
+## 3. IMPORTANT: EXISTING PROJECT
+
+The Next.js project has already been initialized.
+
+DO NOT create another Next.js project.
+
+DO NOT repeat the initial installation process.
+
+First, inspect the existing project, including:
+
+- package.json
+- Existing dependencies.
+- Next.js configuration.
+- TypeScript configuration.
+- Existing application routes.
+- Existing components.
+- Existing CSS and Tailwind configuration.
+- Existing assets.
+- Existing folder structure.
+
+Understand the existing setup before making changes.
+
+Preserve working configurations and existing useful code.
+
+Install additional dependencies only when genuinely necessary.
+
+## 4. TECHNOLOGY STACK
+
+Follow the established WDA technology stack:
+
+Frontend:
+- Next.js.
+- React.
+- TypeScript.
+- JavaScript.
+- Tailwind CSS.
+- Vanilla CSS.
+- Lucide React icons.
+
+Data visualization:
+- D3.js when appropriate.
+
+Backend:
+- To be developed in a later phase.
+- Do not implement a backend at this stage.
+- Prepare clean service interfaces for future API integration.
+
+Programming language distribution:
+- Approximately 75% TypeScript.
+- Approximately 25% JavaScript.
+
+Use TypeScript as the primary development language.
+
+Use JavaScript where it is practical and appropriate.
+
+Do not introduce unnecessary frameworks or libraries.
+
+## 5. WDA BRAND IDENTITY
+
+WDA Web Programs must inherit the visual identity of the wider WDA ecosystem.
+
+The three official branding colors represent:
+
+- Green: Vegetation and trees.
+- Brown: Land and soil.
+- Blue: Water bodies and sky.
+
+Preserve the recognizable WDA three-stripe branding.
+
+Use the existing WDA design language for:
+
+- Navigation.
+- Branding.
+- Typography.
+- Buttons.
+- Cards.
+- Layout.
+- Footer.
+- Theme system.
+
+Create a professional design system with reusable CSS variables and Tailwind-compatible design tokens.
+
+Support:
+
+- Light mode.
+- Dark mode.
+- Responsive layouts.
+- Consistent spacing.
+- Modern typography.
+- Smooth but restrained animations.
+- Accessible color contrast.
+
+Use neutral backgrounds for individual application workspaces where necessary.
+
+Do not force all individual programs to use identical visual layouts. Their interfaces should be optimized for their particular functionality while maintaining WDA branding.
+
+## 6. WEBSITE STRUCTURE
+
+Create the following primary routes:
+
+/
+  Homepage.
+
+/programs
+  Complete programs directory.
+
+/categories
+  All program categories.
+
+/categories/[slug]
+  Individual category pages.
+
+/programs/[slug]
+  Individual program pages.
+
+/about
+  About WDA Web Programs.
+
+/contact
+  Contact page.
+
+/privacy-policy
+  Privacy policy.
+
+/terms
+  Terms and conditions.
+
+Use appropriate Next.js App Router conventions.
+
+Implement proper page metadata and SEO.
+
+## 7. NAVIGATION
+
+Build a modern responsive navbar.
+
+Include:
+
+- WDA Web Programs logo/branding.
+- Home.
+- Programs.
+- Categories.
+- About.
+- Search.
+- Theme switcher.
+
+For desktop, use a clean horizontal navigation.
+
+For mobile, implement an appropriate mobile navigation menu.
+
+Navigation should remain consistent throughout the platform.
+
+## 8. HOMEPAGE DESIGN
+
+Build a polished homepage containing:
+
+SECTION 1: HERO
+
+- Strong heading introducing WDA Web Programs.
+- Short descriptive paragraph.
+- Prominent program search bar.
+- Explore Programs call to action.
+- Attractive but restrained visual design.
+
+SECTION 2: FEATURED PROGRAMS
+
+Show selected programs using attractive cards.
+
+Each card should contain:
+
+- Program icon or illustration.
+- Program name.
+- Short description.
+- Category.
+- Link to the application.
+
+SECTION 3: BROWSE CATEGORIES
+
+Display category cards with appropriate icons, descriptions and program counts.
+
+SECTION 4: POPULAR PROGRAMS
+
+Display selected popular applications.
+
+SECTION 5: RECENTLY ADDED
+
+Display newly introduced applications.
+
+SECTION 6: EXPLORE ALL PROGRAMS
+
+Provide a clear route to the complete directory.
+
+SECTION 7: FOOTER
+
+Include:
+
+- WDA branding.
+- Website navigation.
+- Program categories.
+- About.
+- Contact.
+- Privacy policy.
+- Terms.
+- Links to other WDA ecosystem platforms.
+
+Do not invent production statistics, usage numbers or user reviews.
+
+Use clearly identified sample content only where necessary.
+
+## 9. PROGRAM CATEGORIES
+
+Create a scalable category system with the following initial categories:
+
+1. Clocks and Time
+2. Calendars and Scheduling
+3. Productivity
+4. Games
+5. Mathematics and Scientific Tools
+6. Text and Developer Tools
+7. File and Media Utilities
+8. Education and Learning
+9. Converters and Calculators
+10. Random Generators
+11. Design and Creativity
+12. Other Utilities
+
+The category architecture must support adding new categories later.
+
+Each category should have:
+
+- Unique identifier.
+- Name.
+- Slug.
+- Description.
+- Icon.
+- Associated programs.
+
+## 10. PROGRAM REGISTRY
+
+This is one of the most important architectural requirements.
+
+Build a centralized program registry.
+
+Every application must be registered in a structured and reusable system.
+
+A program should support metadata such as:
+
+- Unique ID.
+- Name.
+- Slug.
+- Description.
+- Category.
+- Icon.
+- Featured status.
+- Publication status.
+- Creation date.
+- Last updated date.
+- Search keywords.
+- Tags.
+- Route.
+- Version, where appropriate.
+
+Use the registry to power:
+
+- Homepage program cards.
+- Program directory.
+- Search.
+- Category filtering.
+- Featured programs.
+- Recently added programs.
+- Related programs.
+- Program details.
+
+Do not manually duplicate program information across multiple pages.
+
+Design the registry so that adding a new program is straightforward.
+
+## 11. PROGRAM DIRECTORY
+
+Create a comprehensive programs directory.
+
+Requirements:
+
+- Search programs by name.
+- Search using keywords.
+- Filter by category.
+- Sort alphabetically.
+- Display featured programs.
+- Display recently added programs.
+- Responsive grid layout.
+- Clear empty search results.
+- Appropriate loading and error states where needed.
+
+Keep the search and filtering architecture reusable.
+
+## 12. INDIVIDUAL PROGRAM ARCHITECTURE
+
+Every application should have a dedicated route and an independent implementation.
+
+Examples:
+
+/programs/clock
+/programs/world-clock
+/programs/stopwatch
+/programs/countdown-timer
+/programs/calendar
+/programs/to-do-list
+/programs/snake
+/programs/sudoku
+/programs/scientific-calculator
+/programs/word-counter
+
+Individual applications should be modular.
+
+Separate program logic, UI components, styles and utility functions where appropriate.
+
+Avoid creating one enormous component containing all applications.
+
+Individual programs should not unnecessarily load code belonging to unrelated programs.
+
+Use appropriate dynamic imports and lazy loading.
+
+## 13. FIRST PROGRAM COLLECTION
+
+Prepare the platform to accommodate these initial applications:
+
+CLOCKS:
+- Digital Clock.
+- Analog Clock.
+- World Clock.
+- Stopwatch.
+- Countdown Timer.
+- Alarm Clock.
+- Pomodoro Timer.
+
+CALENDARS:
+- Monthly Calendar.
+- Yearly Calendar.
+- Date Calculator.
+- Working Days Calculator.
+- Age Calculator.
+
+PRODUCTIVITY:
+- Personal To-Do List.
+- Notes Application.
+- Daily Planner.
+- Habit Tracker.
+- Goal Tracker.
+
+GAMES:
+- Snake.
+- Sudoku.
+- Chess.
+- Tic-Tac-Toe.
+- Memory Matching.
+- Minesweeper.
+
+MATHEMATICS:
+- Scientific Calculator.
+- Graphing Calculator.
+- Percentage Calculator.
+- Unit Converter.
+- Statistics Calculator.
+- Equation Solver.
+
+DEVELOPER TOOLS:
+- JSON Formatter.
+- JSON Validator.
+- Base64 Encoder and Decoder.
+- URL Encoder and Decoder.
+- Word Counter.
+- Character Counter.
+
+FILE AND MEDIA:
+- Image Converter.
+- Image Compressor.
+- PDF Utilities.
+- Media Metadata Inspector.
+- Authorized Media Download Utilities.
+
+EDUCATION:
+- Flashcards.
+- Quiz Application.
+- Typing Speed Test.
+- Multiplication Practice.
+- Memory Training.
+
+Do not attempt to implement every application immediately.
+
+Build the architecture and initially populate the registry with appropriate program entries and publication statuses.
+
+Only mark applications as active when they actually work.
+
+## 14. INDIVIDUAL PROGRAM EXPERIENCE
+
+Every program should have a dedicated application interface.
+
+Where appropriate, include:
+
+- Application title.
+- Short description.
+- Main application workspace.
+- Settings.
+- Instructions.
+- Reset functionality.
+- Full-screen functionality.
+- Related programs.
+- Responsive controls.
+
+Prioritize the actual application workspace.
+
+Avoid excessive surrounding content that distracts from using the program.
+
+## 15. LOCAL-FIRST FUNCTIONALITY
+
+Since the backend will be developed later, prioritize applications that can operate entirely in the browser.
+
+Where appropriate, use localStorage or IndexedDB for user data.
+
+Examples:
+
+- To-do lists.
+- Notes.
+- Game scores.
+- Personal preferences.
+- Selected clock timezones.
+- Calendar preferences.
+
+Implement sensible persistence and error handling.
+
+Do not store sensitive information insecurely.
+
+Do not pretend that locally stored information is synchronized across devices.
+
+## 16. FUTURE BACKEND INTEGRATION
+
+Prepare the frontend for future backend development.
+
+Create:
+
+- TypeScript data models.
+- Service interfaces.
+- Data access abstractions.
+- Clear separation between UI and business logic.
+- Appropriate API integration points.
+
+Potential future capabilities:
+
+- User authentication.
+- User profiles.
+- Cloud-synchronized to-do lists.
+- Saved preferences.
+- Favorite programs.
+- User-generated content.
+- Multiplayer functionality.
+- Program usage analytics.
+
+Do not implement fake APIs or mock authentication presented as production functionality.
+
+The frontend should work independently until real backend services become available.
+
+## 17. RESPONSIVENESS
+
+The platform must be mobile-first.
+
+Test and optimize:
+
+- Desktop.
+- Laptop.
+- Tablet.
+- Mobile phones.
+
+All applications should be usable on touchscreens.
+
+Ensure appropriate responsive layouts for games, calculators, clocks, calendars and other interactive tools.
+
+Do not simply shrink desktop layouts to fit mobile screens.
+
+Design suitable mobile interaction patterns.
+
+## 18. ACCESSIBILITY
+
+Follow modern accessibility practices.
+
+Include:
+
+- Semantic HTML.
+- Keyboard navigation.
+- Accessible labels.
+- Visible focus indicators.
+- Appropriate color contrast.
+- Screen-reader-friendly controls.
+- Reduced-motion support.
+
+Games and interactive applications should have suitable keyboard and touch controls where possible.
+
+## 19. PERFORMANCE
+
+Prioritize performance.
+
+Implement:
+
+- Next.js optimization features.
+- Lazy loading.
+- Code splitting.
+- Dynamic imports where appropriate.
+- Optimized images.
+- Efficient React rendering.
+- Minimal unnecessary dependencies.
+
+Avoid loading all individual program implementations on the homepage.
+
+The platform must remain performant as the program catalogue grows.
+
+## 20. SEARCH ENGINE OPTIMIZATION
+
+Implement:
+
+- Appropriate page titles.
+- Meta descriptions.
+- Canonical URLs where applicable.
+- Open Graph metadata.
+- Sitemap.
+- Robots configuration.
+- Descriptive program URLs.
+- Semantic page structure.
+
+Each public program should eventually have its own indexable landing page.
+
+## 21. SECURITY AND RESPONSIBLE FUNCTIONALITY
+
+Treat all user input as untrusted.
+
+Avoid unsafe code execution.
+
+Sanitize and validate user-generated content.
+
+For media downloading applications, support only authorized content and legitimate downloading workflows.
+
+Do not implement DRM bypassing, access-control circumvention or unauthorized downloading of copyrighted material.
+
+Do not expose secrets or credentials in frontend code.
+
+## 22. DEVELOPMENT STANDARDS
+
+Use clean, maintainable code.
+
+Requirements:
+
+- Reusable components.
+- Clear folder structure.
+- Consistent naming conventions.
+- Strong TypeScript typing.
+- Proper error handling.
+- Minimal code duplication.
+- Meaningful comments.
+- Maintainable CSS.
+- Modular application logic.
+
+Avoid unnecessary abstractions.
+
+Do not introduce complicated architecture when a simple solution is sufficient.
+
+## 23. DEVELOPMENT EXECUTION PLAN
+
+Work in the following order:
+
+PHASE 1:
+Inspect the existing Next.js project and understand its configuration.
+
+PHASE 2:
+Establish the WDA design system and reusable components.
+
+PHASE 3:
+Implement the navbar, footer and responsive layouts.
+
+PHASE 4:
+Build the homepage.
+
+PHASE 5:
+Build the program registry and category registry.
+
+PHASE 6:
+Build the programs directory, category pages and search functionality.
+
+PHASE 7:
+Create the reusable individual program page architecture.
+
+PHASE 8:
+Implement a small initial collection of fully functional applications.
+
+PHASE 9:
+Test responsiveness, accessibility, functionality and performance.
+
+PHASE 10:
+Document how future programs should be added.
+
+## 24. FINAL EXPECTATION
+
+The final result must look and feel like a professional technology platform, not a basic template or an ordinary tools directory.
+
+It should have:
+
+- Strong WDA branding.
+- Excellent UI/UX.
+- Modern visual design.
+- Intuitive navigation.
+- Fast program discovery.
+- A scalable application architecture.
+- Responsive layouts.
+- Functional interactive applications.
+- Clean and maintainable code.
+
+Prioritize quality over the number of applications initially implemented.
+
+Do not mark unfinished functionality as complete.
+
+Do not replace existing project configurations unnecessarily.
+
+After development, provide a clear summary of:
+
+1. Files created.
+2. Files modified.
+3. Architecture implemented.
+4. Features completed.
+5. Applications actually functional.
+6. Remaining tasks.
+7. Commands required to run and build the project.
+
+Build WDA Web Programs as a long-term, scalable member of the WDA ecosystem.
